@@ -1,0 +1,4 @@
+interface:
+  display_name: "zkSNARK"
+  short_description: "Rust zkSNARK engineering skill"
+  default_prompt: "Use $zksnark to implement an arkworks-based circuit, proof system, or supporting algebra safely."

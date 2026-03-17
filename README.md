@@ -16,7 +16,7 @@ This skill focuses on:
 After pushing this repository to GitHub, install it with:
 
 ```bash
-npx skills add https://github.com/<your-github-username>/zksnark-skill --skill zksnark
+npx skills add https://github.com/5Donghwan/zksnark-skill --skill zksnark
 ```
 
 ## Included Skill
